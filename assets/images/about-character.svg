@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="skin2" cx="0.4" cy="0.4" r="0.8">
+      <stop offset="0%" stop-color="#ffd4b3"/>
+      <stop offset="60%" stop-color="#f5b895"/>
+      <stop offset="100%" stop-color="#d89575"/>
+    </radialGradient>
+
+    <radialGradient id="hair2" cx="0.3" cy="0.3" r="0.9">
+      <stop offset="0%" stop-color="#6b4226"/>
+      <stop offset="60%" stop-color="#4a2c1a"/>
+      <stop offset="100%" stop-color="#2d1810"/>
+    </radialGradient>
+
+    <linearGradient id="shirt2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+
+    <linearGradient id="mug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <radialGradient id="floor2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cheek2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Floor shadow -->
+  <ellipse cx="200" cy="370" rx="140" ry="18" fill="url(#floor2)"/>
+
+  <!-- Floating tech icons -->
+  <g opacity="0.8">
+    <!-- Chart icon top left -->
+    <g transform="translate(30, 50)">
+      <rect x="0" y="0" width="40" height="40" rx="8" fill="#6366f1" opacity="0.85"/>
+      <rect x="8" y="22" width="5" height="12" rx="1" fill="white"/>
+      <rect x="16" y="15" width="5" height="19" rx="1" fill="white"/>
+      <rect x="24" y="10" width="5" height="24" rx="1" fill="white"/>
+    </g>
+
+    <!-- SQL icon top right -->
+    <g transform="translate(320, 40)">
+      <rect x="0" y="0" width="50" height="40" rx="8" fill="#10b981" opacity="0.85"/>
+      <text x="25" y="26" font-family="monospace" font-size="14" font-weight="bold" fill="white" text-anchor="middle">SQL</text>
+    </g>
+
+    <!-- Python snake icon -->
+    <g transform="translate(20, 160)">
+      <circle cx="20" cy="20" r="20" fill="#f59e0b" opacity="0.85"/>
+      <text x="20" y="27" font-family="monospace" font-size="20" font-weight="bold" fill="white" text-anchor="middle">🐍</text>
+    </g>
+
+    <!-- Graph icon right -->
+    <g transform="translate(335, 150)">
+      <circle cx="20" cy="20" r="20" fill="#ec4899" opacity="0.85"/>
+      <path d="M 8 28 L 14 20 L 20 24 L 28 12" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- dots -->
+    <circle cx="80" cy="280" r="4" fill="#6366f1"/>
+    <circle cx="340" cy="280" r="4" fill="#ec4899"/>
+    <circle cx="360" cy="220" r="3" fill="#10b981"/>
+    <circle cx="60" cy="230" r="3" fill="#f59e0b"/>
+  </g>
+
+  <!-- DESK -->
+  <g>
+    <!-- Desk top -->
+    <rect x="60" y="310" width="280" height="20" rx="4" fill="url(#desk)"/>
+    <!-- Desk shadow -->
+    <rect x="60" y="325" width="280" height="5" fill="#5b21b6" opacity="0.6"/>
+
+    <!-- MUG on desk -->
+    <g transform="translate(260, 270)">
+      <!-- Mug body -->
+      <path d="M 5 5 L 5 38 Q 5 45 12 45 L 38 45 Q 45 45 45 38 L 45 5 Z" fill="url(#mug)"/>
+      <!-- Handle -->
+      <path d="M 45 15 Q 58 15 58 28 Q 58 40 45 40" stroke="#d97706" stroke-width="4" fill="none"/>
+      <!-- Coffee -->
+      <ellipse cx="25" cy="8" rx="18" ry="4" fill="#5d2f0a"/>
+      <!-- Steam -->
+      <path d="M 15 0 Q 13 -6 17 -10 Q 14 -14 18 -20" stroke="#cbd5e1" stroke-width="2" fill="none" opacity="0.6"/>
+      <path d="M 25 0 Q 23 -6 27 -10 Q 24 -14 28 -20" stroke="#cbd5e1" stroke-width="2" fill="none" opacity="0.6"/>
+      <path d="M 35 0 Q 33 -6 37 -10 Q 34 -14 38 -20" stroke="#cbd5e1" stroke-width="2" fill="none" opacity="0.6"/>
+    </g>
+
+    <!-- NOTEBOOK / document on desk -->
+    <g transform="translate(80, 278)">
+      <rect x="0" y="0" width="60" height="35" rx="2" fill="#f3f4f6" transform="rotate(-5)"/>
+      <line x1="5" y1="8" x2="55" y2="8" stroke="#6366f1" stroke-width="1.5" transform="rotate(-5)"/>
+      <line x1="5" y1="15" x2="50" y2="15" stroke="#9ca3af" stroke-width="1" transform="rotate(-5)"/>
+      <line x1="5" y1="22" x2="45" y2="22" stroke="#9ca3af" stroke-width="1" transform="rotate(-5)"/>
+    </g>
+  </g>
+
+  <!-- CHARACTER (sitting, waving) -->
+  <g>
+    <!-- Torso behind desk -->
+    <path d="M 140 235 Q 140 210 170 205 L 230 205 Q 260 210 260 235 L 260 315 L 140 315 Z" fill="url(#shirt2)"/>
+
+    <!-- Shirt highlight -->
+    <path d="M 145 240 Q 145 215 170 210 L 190 210 L 180 310 L 145 310 Z" fill="#ffffff" opacity="0.1"/>
+
+    <!-- Shirt collar -->
+    <path d="M 180 205 Q 200 220 220 205 L 215 225 Q 200 232 185 225 Z" fill="#1e293b"/>
+
+    <!-- NECK -->
+    <rect x="190" y="185" width="20" height="25" fill="url(#skin2)"/>
+
+    <!-- LEFT ARM (waving) -->
+    <g>
+      <!-- Arm -->
+      <path d="M 145 240 Q 105 210 100 160 Q 100 150 110 148 Q 125 148 130 165 L 155 240 Z" fill="url(#shirt2)"/>
+      <!-- Hand raised -->
+      <circle cx="107" cy="150" r="18" fill="url(#skin2)"/>
+      <!-- Fingers suggesting wave -->
+      <ellipse cx="105" cy="137" rx="3" ry="8" fill="url(#skin2)" transform="rotate(-10 105 137)"/>
+      <ellipse cx="112" cy="135" rx="3" ry="9" fill="url(#skin2)" transform="rotate(-5 112 135)"/>
+      <ellipse cx="118" cy="137" rx="3" ry="8" fill="url(#skin2)" transform="rotate(5 118 137)"/>
+    </g>
+
+    <!-- RIGHT ARM (resting on desk) -->
+    <g>
+      <path d="M 260 240 Q 290 260 295 290 Q 295 300 285 305 L 255 305 Z" fill="url(#shirt2)"/>
+      <circle cx="285" cy="300" r="14" fill="url(#skin2)"/>
+    </g>
+
+    <!-- HEAD -->
+    <!-- Head -->
+    <ellipse cx="200" cy="130" rx="65" ry="68" fill="url(#skin2)"/>
+
+    <!-- Ears -->
+    <ellipse cx="140" cy="135" rx="8" ry="12" fill="url(#skin2)"/>
+    <ellipse cx="260" cy="135" rx="8" ry="12" fill="url(#skin2)"/>
+
+    <!-- Cheeks -->
+    <circle cx="160" cy="150" r="13" fill="url(#cheek2)"/>
+    <circle cx="240" cy="150" r="13" fill="url(#cheek2)"/>
+
+    <!-- CURLY HAIR -->
+    <g>
+      <path d="M 140 100 Q 135 55 180 42 Q 200 35 225 42 Q 270 55 265 100 Q 272 85 255 78 Q 260 62 240 58 Q 220 40 200 45 Q 180 40 160 58 Q 140 62 145 78 Q 128 85 140 100 Z" fill="url(#hair2)"/>
+
+      <circle cx="148" cy="75" r="15" fill="url(#hair2)"/>
+      <circle cx="165" cy="58" r="17" fill="url(#hair2)"/>
+      <circle cx="185" cy="45" r="18" fill="url(#hair2)"/>
+      <circle cx="210" cy="45" r="18" fill="url(#hair2)"/>
+      <circle cx="232" cy="55" r="17" fill="url(#hair2)"/>
+      <circle cx="250" cy="75" r="15" fill="url(#hair2)"/>
+
+      <circle cx="175" cy="85" r="13" fill="url(#hair2)"/>
+      <circle cx="225" cy="85" r="13" fill="url(#hair2)"/>
+
+      <!-- Hair highlights -->
+      <circle cx="175" cy="50" r="5" fill="#8b5a3c" opacity="0.7"/>
+      <circle cx="205" cy="42" r="4" fill="#8b5a3c" opacity="0.7"/>
+      <circle cx="228" cy="48" r="5" fill="#8b5a3c" opacity="0.6"/>
+    </g>
+
+    <!-- EYEBROWS -->
+    <path d="M 160 120 Q 172 114 185 120" stroke="#2d1810" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M 215 120 Q 228 114 240 120" stroke="#2d1810" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- GLASSES -->
+    <g>
+      <circle cx="172" cy="145" r="24" fill="#1e293b" fill-opacity="0.15" stroke="#1a1a2e" stroke-width="3.5"/>
+      <ellipse cx="164" cy="138" rx="7" ry="5" fill="#ffffff" opacity="0.7" transform="rotate(-20 164 138)"/>
+
+      <circle cx="228" cy="145" r="24" fill="#1e293b" fill-opacity="0.15" stroke="#1a1a2e" stroke-width="3.5"/>
+      <ellipse cx="220" cy="138" rx="7" ry="5" fill="#ffffff" opacity="0.7" transform="rotate(-20 220 138)"/>
+
+      <path d="M 196 145 L 204 145" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 148 145 L 140 142" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M 252 145 L 260 142" stroke="#1a1a2e" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Eyes -->
+    <circle cx="172" cy="147" r="4" fill="#1e293b"/>
+    <circle cx="228" cy="147" r="4" fill="#1e293b"/>
+    <circle cx="173" cy="145" r="1.3" fill="#ffffff"/>
+    <circle cx="229" cy="145" r="1.3" fill="#ffffff"/>
+
+    <!-- NOSE -->
+    <path d="M 200 158 Q 196 172 199 180 Q 201 184 204 180 Q 203 172 200 158" fill="#d89575" opacity="0.5"/>
+
+    <!-- MOUTH (big smile) -->
+    <path d="M 180 188 Q 200 205 220 188" stroke="#8b3a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 184 189 Q 200 200 216 189" fill="#fb7185" opacity="0.4"/>
+    <!-- Teeth -->
+    <path d="M 188 192 L 212 192 L 210 198 L 190 198 Z" fill="#ffffff" opacity="0.8"/>
+  </g>
+</svg>

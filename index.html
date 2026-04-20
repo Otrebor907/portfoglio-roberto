@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roberto Calisi - Data Analyst. Portfolio professionale con esperienze, competenze e progetti.">
+    <meta name="keywords" content="Roberto Calisi, Data Analyst, Portfolio, Python, SQL, Power BI, Alteryx">
+    <meta name="author" content="Roberto Calisi">
+    <title>Roberto | Data Analyst Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-grid"></div>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>RC<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Chi Sono</a></li>
+                <li><a href="#skills" class="nav-link">Competenze</a></li>
+                <li><a href="#experience" class="nav-link">Esperienza</a></li>
+                <li><a href="#projects" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contatti</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">👋 Ciao, sono</p>
+                <h1 class="hero-title">Roberto <span class="gradient-text"></span></h1>
+                <h2 class="hero-subtitle">
+                    <span class="typed-prefix">&gt; </span><span id="typed"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Trasformo dati grezzi in <strong>insight strategici</strong>. Specializzato in
+                    analisi dati, automazione di processi e sviluppo di dashboard interattive
+                    per supportare decisioni di business data-driven.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Scopri Skill</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contattami</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-count="3">0</span><span>+</span>
+                        <p>Anni Esperienza</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="15">0</span><span>+</span>
+                        <p>Progetti Completati</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="8">0</span><span>+</span>
+                        <p>Tecnologie</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="character-wrapper">
+                    <div class="floating-badge badge-1">
+                        <span>📊</span>
+                        <p>Data Analyst</p>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <span>🐍</span>
+                        <p>Python</p>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <span>⚡</span>
+                        <p>ETL</p>
+                    </div>
+                    <div class="floating-badge badge-4">
+                        <span>📈</span>
+                        <p>Power BI</p>
+                    </div>
+                    <img src="assets/images/hero-character.svg" alt="Roberto Calisi - Character 3D" class="character-svg">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01 / Chi Sono</span>
+                <h2 class="section-title">Un po' di <span class="gradient-text">me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="assets/images/about-character.svg" alt="About character" class="about-svg">
+                    <div class="about-code">
+                        <div class="code-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="code-title">about.py</span>
+                        </div>
+                        <pre><code><span class="code-keyword">class</span> <span class="code-class">Roberto</span>:
+    <span class="code-keyword">def</span> <span class="code-fn">__init__</span>(self):
+        self.role = <span class="code-string">"Data Analyst"</span>
+        self.passion = <span class="code-string">"Data &amp; AI"</span>
+        self.coffee = <span class="code-number">∞</span></code></pre>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="about-lead">
+                        Data Analyst, classe <strong>1997</strong>. Unisco la formazione
+                        economico-finanziaria con le competenze tecniche di data analysis per creare
+                        soluzioni che parlano il linguaggio del business.
+                    </p>
+                    <p>
+                        Il mio percorso è iniziato con una <strong>Laurea in Economia</strong> presso
+                        l'Università di Bari, seguita da un <strong>Master in Financial Management</strong>
+                        alla LUISS Business School di Roma. Ho scoperto però che la mia vera passione era
+                        dare vita ai numeri: oggi lavoro come Data Analyst specializzato in processi
+                        <strong>ETL</strong>, <strong>automazione RPA</strong> e <strong>reportistica avanzata</strong>.
+                    </p>
+                    <p>
+                        Quando non sto scrivendo query SQL o costruendo workflow in Alteryx, mi dedico
+                        all'apprendimento continuo: studio nuove tecnologie, leggo di AI e mi
+                        diverto a sperimentare con progetti personali in Python.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">🎂 Età</span>
+                            <span class="info-value">28 anni</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">🌐 Lingue</span>
+                            <span class="info-value">Italiano, Inglese</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">💼 Ruolo</span>
+                            <span class="info-value">Data Analyst</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Lavoriamo Insieme</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02 / Competenze</span>
+                <h2 class="section-title">Il mio <span class="gradient-text">stack</span> tecnico</h2>
+                <p class="section-subtitle">Strumenti e tecnologie che utilizzo quotidianamente</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>Database &amp; SQL</h3>
+                    <ul class="skill-list">
+                        <li><span>Oracle</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>SQL Server</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>MySQL</span><div class="skill-bar"><div class="skill-fill" data-level="80"></div></div></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">🐍</div>
+                    <h3>Programmazione</h3>
+                    <ul class="skill-list">
+                        <li><span>Python</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>Pandas / NumPy</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>HTML / CSS</span><div class="skill-bar"><div class="skill-fill" data-level="70"></div></div></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">📊</div>
+                    <h3>Data &amp; BI</h3>
+                    <ul class="skill-list">
+                        <li><span>Power BI</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>Alteryx</span><div class="skill-bar"><div class="skill-fill" data-level="90"></div></div></li>
+                        <li><span>Monarch</span><div class="skill-bar"><div class="skill-fill" data-level="75"></div></div></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Automazione RPA</h3>
+                    <ul class="skill-list">
+                        <li><span>UiPath</span><div class="skill-bar"><div class="skill-fill" data-level="80"></div></div></li>
+                        <li><span>Power Automate</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>ETL Workflow</span><div class="skill-bar"><div class="skill-fill" data-level="90"></div></div></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">📑</div>
+                    <h3>Productivity</h3>
+                    <ul class="skill-list">
+                        <li><span>Excel Avanzato</span><div class="skill-bar"><div class="skill-fill" data-level="90"></div></div></li>
+                        <li><span>Office Suite</span><div class="skill-bar"><div class="skill-fill" data-level="90"></div></div></li>
+                        <li><span>Pivot Tables</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon">💡</div>
+                    <h3>Soft Skills</h3>
+                    <ul class="skill-list">
+                        <li><span>Problem Solving</span><div class="skill-bar"><div class="skill-fill" data-level="90"></div></div></li>
+                        <li><span>Team Working</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                        <li><span>Inglese Fluente</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03 / Percorso</span>
+                <h2 class="section-title">Esperienza &amp; <span class="gradient-text">Formazione</span></h2>
+            </div>
+            <div class="timeline">
+                <!-- Experienze di lavoro -->
+                <div class="timeline-item" data-type="work">
+                    <div class="timeline-dot">💼</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 — Presente</span>
+                        <h3>Data Analyst</h3>
+                        <p class="timeline-place">Consulenza strategica • Italia</p>
+                        <ul>
+                            <li>Automazione delle procedure di business con <strong>Power Automate</strong> e <strong>UiPath</strong></li>
+                            <li>Creazione di workflow di <strong>data transformation</strong> e processi ETL con <strong>Alteryx</strong></li>
+                            <li>Controlli di correttezza, accuratezza e consistenza su grandi database <strong>SQL</strong></li>
+                            <li>Estrazione e analisi dati con <strong>Python</strong> (Pandas, NumPy)</li>
+                            <li>Sviluppo di dashboard e reportistica avanzata con <strong>Power BI</strong></li>
+                            <li>Processi di data recovery con software <strong>Monarch</strong></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-type="work">
+                    <div class="timeline-dot">💼</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 — 2022</span>
+                        <h3>Solution Consultant</h3>
+                        <p class="timeline-place">Settore IT Pubblica Amministrazione • Italia</p>
+                        <ul>
+                            <li>Analisi e risoluzione delle problematiche dei clienti</li>
+                            <li>Configurazione del sistema gestionale</li>
+                            <li>Progettazione e produzione di <strong>query SQL</strong> complesse</li>
+                            <li>Application training e coordinamento <strong>UAT testing</strong></li>
+                            <li>Testing di moduli applicativi, integrazione e data quality</li>
+                            <li>Produzione di documentazione tecnica e linee guida</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-type="education">
+                    <div class="timeline-dot">🎓</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 — 2021</span>
+                        <h3>Master in Financial Management</h3>
+                        <p class="timeline-place">LUISS Business School • Roma, Italia</p>
+                        <p>Major in <strong>Administration, Financial and Control</strong>. Focus su Accounting, Financial Management, Principi Contabili Nazionali e Internazionali, Pianificazione e Controllo.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-type="education">
+                    <div class="timeline-dot">🎓</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2016 — 2020</span>
+                        <h3>Laurea Triennale in Economia</h3>
+                        <p class="timeline-place">Università degli Studi di Bari • Bari, Italia</p>
+                        <p>Formazione in Financial Accounting, mercati e istituzioni finanziarie, diritto commerciale.</p>
+                        <p><em>Tesi in Statistica sull'<strong>indice RT del Covid-19</strong>.</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04 / Skills</span>
+                <h2 class="section-title">Skill <span class="gradient-text">Principali</span></h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="project-icon">⚡</div>
+                        <span class="project-type">Automation</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>ETL Pipeline Enterprise</h3>
+                        <p>Workflow ETL con Alteryx per integrare dati da fonti eterogenee (Excel, SQL, CSV) in un data warehouse unificato. Riduzione del tempo di elaborazione del 70%.</p>
+                        <div class="project-tags">
+                            <span>Alteryx</span><span>SQL</span><span>Python</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="project-icon">📊</div>
+                        <span class="project-type">Dashboard</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Dashboard Executive Power BI</h3>
+                        <p>Reportistica interattiva per il monitoraggio KPI aziendali. Visualizzazioni dinamiche con drill-down, filtri avanzati e aggiornamento automatico dei dati.</p>
+                        <div class="project-tags">
+                            <span>Power BI</span><span>DAX</span><span>SQL</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="project-icon">🤖</div>
+                        <span class="project-type">RPA</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Automazione Processi Business</h3>
+                        <p>Bot UiPath e flussi Power Automate per automatizzare procedure ripetitive. Gestione documentale, estrazione dati e integrazione con sistemi legacy.</p>
+                        <div class="project-tags">
+                            <span>UiPath</span><span>Power Automate</span><span>RPA</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <div class="project-icon">🐍</div>
+                        <span class="project-type">Analytics</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Analisi Dati con Python</h3>
+                        <p>Script Python per pulizia, trasformazione e analisi esplorativa di dataset complessi. Utilizzo intensivo di Pandas, NumPy e librerie di visualizzazione.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>Pandas</span><span>NumPy</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="project-icon">📊</div>
+                        <span class="project-type">SQL Management</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Creazione e monitoraggio di database</h3>
+                        <p>Creazione e gestione di database SQL per l'archiviazione e l'analisi dei dati aziendali. Implementazione di query complesse e ottimizzazione delle performance.</p>
+                        <div class="project-tags">
+                            <span>SQL</span><span>Database Design</span><span>Performance Optimization</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">05 / Certificazioni</span>
+                <h2 class="section-title">Corsi &amp; <span class="gradient-text">Certificazioni</span></h2>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card"><span class="cert-icon">🏆</span><h4>Alteryx Foundation Certified</h4></div>
+                <div class="cert-card"><span class="cert-icon">💹</span><h4>Bloomberg Market Concept</h4></div>
+                <div class="cert-card"><span class="cert-icon">📊</span><h4>Microsoft Power BI Desktop</h4></div>
+                <div class="cert-card"><span class="cert-icon">📗</span><h4>Excel Advanced Formulas</h4></div>
+                <div class="cert-card"><span class="cert-icon">📗</span><h4>Excel Data Analysis &amp; Pivot</h4></div>
+                <div class="cert-card"><span class="cert-icon">🧪</span><h4>Alteryx Bootcamp</h4></div>
+                <div class="cert-card"><span class="cert-icon">🐍</span><h4>Python A-Z: Data Science</h4></div>
+                <div class="cert-card"><span class="cert-icon">🗄️</span><h4>SQL Oracle &amp; SQL Server &amp; MySQL</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">06 / Contatti</span>
+                <h2 class="section-title">Parliamone <span class="gradient-text">insieme</span></h2>
+                <p class="section-subtitle">Hai un progetto in mente? Sarei felice di sentirti.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:robertocalisi5@gmail.com">robertocalisi5@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div>
+                            <h4>Lingue</h4>
+                            <p>Italiano (madrelingua) • Inglese (fluente)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div>
+                            <h4>Disponibilità</h4>
+                            <p>Aperto a nuove opportunità</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required placeholder="Il tuo nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="tua@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Oggetto</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Di cosa vuoi parlare?">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Messaggio</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Invia Messaggio</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Roberto</p>
+                <p class="footer-stack">Realizzato con HTML, CSS, JavaScript &amp; Python Flask</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Torna su">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
