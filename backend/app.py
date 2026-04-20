@@ -28,8 +28,8 @@ from flask import Flask, request, jsonify, send_from_directory, redirect
 from flask_cors import CORS
 
 # ==== CONFIG ====
-BASE_DIR = Path(__file__).resolve().parent.parent
-MESSAGES_LOG = BASE_DIR / "backend" / "messages.log"
+BASE_DIR = Path(__file__).resolve().parent.parent / "frontend"
+MESSAGES_LOG = Path(__file__).resolve().parent / "messages.log"
 
 SMTP_HOST = os.environ.get("SMTP_HOST", "smtp.gmail.com")
 SMTP_PORT = int(os.environ.get("SMTP_PORT", 587))
